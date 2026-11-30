@@ -119,7 +119,7 @@ Applications I lead or have led from architecture and development through produc
         <img src="assets/apps/mtb-atlas.png" height="40" alt="M. tuberculosis Atlas logo"/>
       </picture></a><br/>
       <sub>Explore public evidence on <i>M. tuberculosis</i> H37Rv drug targets: genes, structures, compound activity, screens, resistance, drugs and trials.</sub><br/>
-      <sub><a href="https://github.com/sidxz/mtb-atlas">GitHub</a></sub>
+      <sub><a href="https://github.com/sidxz/mtb-atlas">GitHub</a> · <a href="https://atlas.app.biobio.tamu.edu">Live App</a></sub></sub>
     </td>
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/sidxz/molseal"><img src="assets/apps/molseal.svg" height="40" alt="Molseal logo"/></a><br/>
