@@ -127,6 +127,12 @@ Applications I lead or have led from architecture and development through produc
       <sub>Encrypted molecular storage with RDKit: AES-256-GCM records in SQL, with substructure, similarity and exact-key search.</sub><br/>
       <sub><a href="https://github.com/sidxz/molseal">GitHub</a> · <a href="https://pypi.org/project/molseal/">PyPI</a></sub>
     </td>
+  <td width="33%" valign="top" align="center">
+      <a href="https://github.com/sidxz/doculib"><img src="assets/apps/docustore.svg" height="40" alt="Doculib logo"/></a><br/>
+      <b>DocuLib Evidence API</b><br/>
+      <sub>Evidence API for TB Literature. Read a short summary and see the articles that support or refute your claim.</sub><br/>
+      <sub><a href="https://github.com/sidxz/doculib">GitHub</a> · <a href="https://doculib.app.biobio.tamu.edu/">Live App</a></sub>
+    </td>
   </tr>
 </table>
 
