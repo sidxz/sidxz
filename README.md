@@ -3,7 +3,7 @@
 </div>
 <p align="right">
   <a href="https://www.linkedin.com/in/sidxz"><img src="assets/icons/linkedin.svg" height="24" alt="LinkedIn"/></a>&nbsp;
-  <a href="https://saclab.biobio.tamu.edu/"><img src="assets/icons/saclab.svg" height="24" alt="SacLab, Texas A&amp;M"/></a>
+  <a href="https://saclab.biobio.tamu.edu/lab-members/siddhant-rath/"><img src="assets/icons/saclab.svg" height="24" alt="SacLab, Texas A&amp;M"/></a>
 </p>
 
 <!-- <div align="center">
@@ -12,7 +12,7 @@
 
 ## About Me
 
-I'm a software and machine learning engineer at Texas A&M AgriLife Research, working alongside structural biologists, medicinal chemists, and computational scientists on early-stage drug discovery. 
+I'm a research software engineer at Texas A&M AgriLife Research, working alongside structural biologists, medicinal chemists, and computational scientists on early-stage drug discovery. 
 
 📍 Austin, TX &nbsp;·&nbsp; M.S. CS, Texas A&M
 
