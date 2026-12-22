@@ -49,7 +49,8 @@ Applications I lead or have led from architecture and development through produc
   <td valign="top">
     <b>CAGE-Fusion</b> &nbsp;·&nbsp;
     <a href="https://doi.org/10.1186/s13321-026-01207-4">Publication</a> ·
-    <a href="https://github.com/sidxz/cage_fusion">GitHub</a> · <b>Featured In </b> (
+    <a href="https://nupred.app.biobio.tamu.edu/">Live App</a> ·
+    <a href="https://github.com/sidxz/cage_fusion">GitHub</a> <br /> <b>Featured In </b> (
     <a href="https://www.drugtargetreview.com/researchers-develop-ai-system-to-accelerate-tuberculosis-drug-discovery/2136121.article">Drug Target Review</a> ·
     <a href="https://phys.org/news/2026-07-tuberculosis-drug-discovery-smarter-ai.html">Phys.org</a> ·
     <a href="https://www.the-microbiologist.com/news/tuberculosis-drug-discovery-gets-smarter-with-ai/9645.article">The Microbiologist</a> ·
